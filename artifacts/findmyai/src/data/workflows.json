@@ -1,0 +1,372 @@
+[
+  {
+    "id": "build-landing-page",
+    "title": "Build a Landing Page",
+    "slug": "build-landing-page",
+    "description": "Go from idea to a beautiful, live landing page — without a team.",
+    "roles": ["founder", "marketer", "freelancer", "ui-ux-designer"],
+    "experienceLevels": ["beginner", "intermediate"],
+    "goal": "landing-page",
+    "steps": [
+      {
+        "step": 1,
+        "phase": "Ideation & Copy",
+        "description": "Use AI to define your value proposition, headline, and key messages before designing anything.",
+        "tools": ["chatgpt", "claude"],
+        "why": "Getting the copy right first prevents redesigning around weak messaging later."
+      },
+      {
+        "step": 2,
+        "phase": "Visual Design",
+        "description": "Design the layout and visual identity. If you're a designer, use Figma. If not, Framer handles both design and publishing.",
+        "tools": ["figma", "framer"],
+        "why": "A polished visual design builds trust instantly. Framer produces real published pages — no dev needed."
+      },
+      {
+        "step": 3,
+        "phase": "UI Generation (optional)",
+        "description": "For React-based sites, generate components with v0 or build a full app with Bolt.",
+        "tools": ["v0", "bolt"],
+        "why": "Skip weeks of CSS work. Generate polished, responsive components from a description."
+      },
+      {
+        "step": 4,
+        "phase": "Copywriting",
+        "description": "Refine headlines, CTAs, and page sections for conversion.",
+        "tools": ["copy-ai", "grammarly"],
+        "why": "Conversion-focused copy is a different skill than design. AI helps you test different angles fast."
+      },
+      {
+        "step": 5,
+        "phase": "Deploy",
+        "description": "Publish your site with zero DevOps overhead.",
+        "tools": ["vercel", "framer"],
+        "why": "Push to GitHub and your site is live globally in seconds. Framer publishes directly from the editor."
+      }
+    ],
+    "estimatedTime": "2-8 hours",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "build-saas-mvp",
+    "title": "Build a SaaS MVP",
+    "slug": "build-saas-mvp",
+    "description": "Go from idea to a working, deployable SaaS product with real users.",
+    "roles": ["founder", "frontend-developer", "backend-developer", "freelancer"],
+    "experienceLevels": ["intermediate", "advanced"],
+    "goal": "saas-mvp",
+    "steps": [
+      {
+        "step": 1,
+        "phase": "Product Design",
+        "description": "Map out your user flows, core features, and data model before writing any code.",
+        "tools": ["notion", "figma"],
+        "why": "Spending a day designing saves a week of rework. Know what you're building before building it."
+      },
+      {
+        "step": 2,
+        "phase": "UI Generation",
+        "description": "Generate your core UI components and page layouts rapidly.",
+        "tools": ["v0", "lovable", "bolt"],
+        "why": "AI-generated UI gives you a working skeleton in hours instead of days."
+      },
+      {
+        "step": 3,
+        "phase": "Code Refinement",
+        "description": "Take the generated scaffold and customize it in an AI-native editor.",
+        "tools": ["cursor"],
+        "why": "Cursor understands your whole codebase and can implement features across multiple files at once."
+      },
+      {
+        "step": 4,
+        "phase": "Backend & Database",
+        "description": "Add auth, database, and APIs with a managed backend platform.",
+        "tools": ["supabase"],
+        "why": "Supabase gives you Postgres + auth + storage in one dashboard — without managing any infrastructure."
+      },
+      {
+        "step": 5,
+        "phase": "Payments",
+        "description": "Integrate payment processing to charge users from day one.",
+        "tools": ["stripe"],
+        "why": "Add a paywall before you have too many free users. Stripe takes 30 minutes to integrate."
+      },
+      {
+        "step": 6,
+        "phase": "Deploy & Monitor",
+        "description": "Ship to production and set up error monitoring.",
+        "tools": ["vercel", "sentry", "posthog"],
+        "why": "Know immediately when something breaks and how users actually use your product."
+      }
+    ],
+    "estimatedTime": "1-4 weeks",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "debug-react-code",
+    "title": "Debug React Code",
+    "slug": "debug-react-code",
+    "description": "Methodically find and fix bugs in React applications using AI tools.",
+    "roles": ["frontend-developer", "fullstack-developer"],
+    "experienceLevels": ["beginner", "intermediate", "advanced"],
+    "goal": "debugging",
+    "steps": [
+      {
+        "step": 1,
+        "phase": "Error Capture",
+        "description": "Find the exact error message, stack trace, and the conditions that reproduce it.",
+        "tools": ["sentry"],
+        "why": "Production bugs without context are nearly impossible to fix. Sentry gives you the full picture."
+      },
+      {
+        "step": 2,
+        "phase": "AI-Assisted Debugging",
+        "description": "Share the error and relevant code with an AI assistant to identify the root cause.",
+        "tools": ["cursor", "claude"],
+        "why": "Cursor has full codebase context. Claude is excellent at reasoning through complex bugs systematically."
+      },
+      {
+        "step": 3,
+        "phase": "Fix & Test",
+        "description": "Implement the fix and write a regression test to prevent recurrence.",
+        "tools": ["cursor", "vitest"],
+        "why": "A bug fixed without a test is a bug waiting to come back."
+      },
+      {
+        "step": 4,
+        "phase": "Deploy & Verify",
+        "description": "Ship the fix and confirm it's resolved in production.",
+        "tools": ["github-actions", "vercel"],
+        "why": "Automated CI ensures your fix doesn't break other things before it reaches users."
+      }
+    ],
+    "estimatedTime": "30 mins - 4 hours",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "study-for-exam",
+    "title": "Study for an Exam",
+    "slug": "study-for-exam",
+    "description": "An AI-powered study workflow that actually leads to understanding and retention.",
+    "roles": ["student"],
+    "experienceLevels": ["beginner"],
+    "goal": "studying",
+    "steps": [
+      {
+        "step": 1,
+        "phase": "Research & Understanding",
+        "description": "Use AI to explain difficult concepts in plain language and find reliable sources.",
+        "tools": ["perplexity", "khanacademy"],
+        "why": "Understanding comes before memorization. Use Perplexity for current info, Khan for conceptual depth."
+      },
+      {
+        "step": 2,
+        "phase": "Note Organization",
+        "description": "Organize your notes into a structured, searchable knowledge base.",
+        "tools": ["notion"],
+        "why": "Organized notes are twice as useful. Notion lets you structure, tag, and link everything."
+      },
+      {
+        "step": 3,
+        "phase": "AI Tutoring",
+        "description": "Practice explaining concepts back to an AI tutor and identify gaps.",
+        "tools": ["chatgpt", "claude"],
+        "why": "The Feynman technique — explain it simply — is the fastest way to find what you don't understand."
+      },
+      {
+        "step": 4,
+        "phase": "Active Recall",
+        "description": "Create and review spaced repetition flashcards for key facts.",
+        "tools": ["anki"],
+        "why": "Spaced repetition is scientifically the most efficient way to retain information long-term."
+      },
+      {
+        "step": 5,
+        "phase": "Practice Problems",
+        "description": "Generate practice questions and work through them with AI feedback.",
+        "tools": ["chatgpt", "perplexity"],
+        "why": "Testing yourself is far more effective than re-reading notes."
+      }
+    ],
+    "estimatedTime": "Ongoing",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "create-content-strategy",
+    "title": "Build a Content Strategy",
+    "slug": "create-content-strategy",
+    "description": "Plan, create, and distribute content consistently across channels.",
+    "roles": ["marketer", "content-creator", "founder", "freelancer"],
+    "experienceLevels": ["beginner", "intermediate"],
+    "goal": "content-marketing",
+    "steps": [
+      {
+        "step": 1,
+        "phase": "Research & Planning",
+        "description": "Research your audience, competitors, and trending topics in your space.",
+        "tools": ["perplexity", "chatgpt"],
+        "why": "Content without strategy is just noise. Research first to create content that actually resonates."
+      },
+      {
+        "step": 2,
+        "phase": "Content Calendar",
+        "description": "Organize your content plan in a structured calendar.",
+        "tools": ["notion", "airtable"],
+        "why": "Consistency requires a system. A content calendar makes publishing predictable."
+      },
+      {
+        "step": 3,
+        "phase": "Content Creation",
+        "description": "Draft written content with AI assistance and human editing.",
+        "tools": ["claude", "copy-ai", "grammarly"],
+        "why": "AI generates drafts fast. Human editing adds voice and accuracy."
+      },
+      {
+        "step": 4,
+        "phase": "Visual Assets",
+        "description": "Create graphics, images, and video content for each piece.",
+        "tools": ["canva", "midjourney", "runway"],
+        "why": "Content with visuals gets significantly more engagement than text alone."
+      },
+      {
+        "step": 5,
+        "phase": "Distribute & Schedule",
+        "description": "Schedule and publish content across all relevant channels.",
+        "tools": ["buffer", "hubspot"],
+        "why": "Batch scheduling keeps you consistent without the daily stress of manual posting."
+      }
+    ],
+    "estimatedTime": "3-5 days setup, ongoing",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "design-ui-component",
+    "title": "Design a UI Component",
+    "slug": "design-ui-component",
+    "description": "From concept to production-ready React component with clean design.",
+    "roles": ["ui-ux-designer", "product-designer", "frontend-developer"],
+    "experienceLevels": ["beginner", "intermediate"],
+    "goal": "ui-design",
+    "steps": [
+      {
+        "step": 1,
+        "phase": "Design Exploration",
+        "description": "Sketch and iterate on the component design in Figma.",
+        "tools": ["figma"],
+        "why": "Design before you code. Changes in Figma take seconds; changes in code take minutes."
+      },
+      {
+        "step": 2,
+        "phase": "Component Generation",
+        "description": "Generate a working React implementation from your design.",
+        "tools": ["v0"],
+        "why": "v0 translates visual descriptions into production-ready shadcn/Tailwind components."
+      },
+      {
+        "step": 3,
+        "phase": "Refinement",
+        "description": "Customize the generated component to match your exact design and behavior.",
+        "tools": ["cursor"],
+        "why": "AI-generated code is a starting point. Cursor helps you iterate quickly without leaving your editor."
+      },
+      {
+        "step": 4,
+        "phase": "Testing",
+        "description": "Write component tests to verify behavior across states.",
+        "tools": ["vitest"],
+        "why": "UI components break in edge cases. Tests catch those before users do."
+      }
+    ],
+    "estimatedTime": "2-6 hours",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "build-api",
+    "title": "Build a REST API",
+    "slug": "build-api",
+    "description": "Design, build, and deploy a production-ready API backend.",
+    "roles": ["backend-developer", "founder", "fullstack-developer"],
+    "experienceLevels": ["intermediate", "advanced"],
+    "goal": "api-development",
+    "steps": [
+      {
+        "step": 1,
+        "phase": "API Design",
+        "description": "Design your API endpoints, data models, and authentication strategy.",
+        "tools": ["claude", "notion"],
+        "why": "A well-designed API is easy to consume. Design first prevents breaking changes later."
+      },
+      {
+        "step": 2,
+        "phase": "Implementation",
+        "description": "Write the API code with AI assistance for boilerplate and logic.",
+        "tools": ["cursor", "github-copilot"],
+        "why": "AI handles 70% of the boilerplate, leaving you to focus on the actual business logic."
+      },
+      {
+        "step": 3,
+        "phase": "Database",
+        "description": "Set up your database and ORM with a managed platform.",
+        "tools": ["supabase"],
+        "why": "Managed databases eliminate infrastructure setup and give you auto-generated REST/GraphQL APIs."
+      },
+      {
+        "step": 4,
+        "phase": "Testing",
+        "description": "Write integration tests for your API endpoints.",
+        "tools": ["vitest", "playwright"],
+        "why": "API tests are fast to write and prevent silent regressions across versions."
+      },
+      {
+        "step": 5,
+        "phase": "Deploy & Monitor",
+        "description": "Deploy to production with CI/CD and error monitoring.",
+        "tools": ["vercel", "github-actions", "sentry"],
+        "why": "Automated deployment and error monitoring from day one saves hours of manual work later."
+      }
+    ],
+    "estimatedTime": "1-2 weeks",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "create-social-content",
+    "title": "Create Social Media Content",
+    "slug": "create-social-content",
+    "description": "Produce high-quality social content efficiently and consistently.",
+    "roles": ["content-creator", "marketer", "founder"],
+    "experienceLevels": ["beginner"],
+    "goal": "social-content",
+    "steps": [
+      {
+        "step": 1,
+        "phase": "Ideas & Copy",
+        "description": "Generate content ideas and write captions using AI.",
+        "tools": ["chatgpt", "copy-ai"],
+        "why": "Never stare at a blank screen again. AI generates 10 variations in the time it takes to write one."
+      },
+      {
+        "step": 2,
+        "phase": "Visual Creation",
+        "description": "Create eye-catching visuals and graphics for each post.",
+        "tools": ["canva", "midjourney"],
+        "why": "Visuals drive engagement. Canva handles templated graphics; Midjourney creates unique AI art."
+      },
+      {
+        "step": 3,
+        "phase": "Video Content",
+        "description": "Add video or animated content where appropriate.",
+        "tools": ["runway", "descript"],
+        "why": "Video content gets 3-5x more reach than static posts on most platforms."
+      },
+      {
+        "step": 4,
+        "phase": "Schedule & Publish",
+        "description": "Batch-schedule your content for consistent publishing.",
+        "tools": ["buffer"],
+        "why": "Batch scheduling once per week beats daily manual posting for consistency and mental health."
+      }
+    ],
+    "estimatedTime": "2-4 hours/week",
+    "difficulty": "beginner"
+  }
+]

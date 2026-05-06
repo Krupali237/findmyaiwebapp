@@ -1,45 +1,69 @@
-# [Project name]
+# FindMyAI
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+AI tool discovery platform — helps developers, founders, designers, students, and marketers find exactly the right AI tools for their workflow through smart search, role-based discovery, category browsing, workflow builder, daily picks, tool comparison, and best-choice helper.
 
 ## Run & Operate
 
-- `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
+- `pnpm --filter @workspace/findmyai run dev` — run the FindMyAI frontend (port 19372)
 - `pnpm run typecheck` — full typecheck across all packages
 - `pnpm run build` — typecheck + build all packages
-- `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
-- `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
+- No backend needed — pure local JSON data
 
 ## Stack
 
 - pnpm workspaces, Node.js 24, TypeScript 5.9
-- API: Express 5
-- DB: PostgreSQL + Drizzle ORM
-- Validation: Zod (`zod/v4`), `drizzle-zod`
-- API codegen: Orval (from OpenAPI spec)
-- Build: esbuild (CJS bundle)
+- Frontend: React 18 + Vite + Tailwind CSS + shadcn/ui
+- Routing: wouter
+- Animation: framer-motion
+- Icons: lucide-react, react-icons
+- Data: Local JSON files (no database, no backend API)
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/findmyai/src/` — main app source
+- `artifacts/findmyai/src/data/tools.json` — 40+ real AI tools
+- `artifacts/findmyai/src/data/workflows.json` — 8 curated workflow guides
+- `artifacts/findmyai/src/types/index.ts` — TypeScript types + constants
+- `artifacts/findmyai/src/lib/data.ts` — all data access helpers (search, filter, recommendations)
+- `artifacts/findmyai/src/pages/` — one file per route
+- `artifacts/findmyai/src/components/` — shared components
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- **No backend / no database** — all data lives in JSON files. Fast, zero infrastructure.
+- **Local search algorithm** — `searchTools()` in `lib/data.ts` uses weighted field scoring (name=10, tagline=6, tags=4, etc.) plus popularity tiebreaking. No external search service.
+- **Role-based discovery** — every tool has a `roleFit: Role[]` field enabling role-filtered browsing.
+- **Daily picks algorithm** — deterministic day-of-year offset on popularity-sorted tool list, changes each day.
+- **Best choice helper** — `getBestChoice()` scores tools by role fit + search relevance + experience level + speed-vs-flexibility slider preference.
+- **wouter for routing** — lightweight, works well with Vite + BASE_URL path prefix.
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+- **Homepage** — hero search, featured tools, daily picks teaser, role-based discovery
+- **Explore** — full searchable/filterable tool browser (40+ tools)
+- **Categories** — browse 11 tool categories
+- **Tool Detail** — full profile with use cases, limitations, when to use, related tools
+- **Compare** — side-by-side comparison of 2-3 tools
+- **Workflow Builder** — guided tool selection for specific goals (8 workflows)
+- **Best Choice Helper** — 3-question quiz that recommends top 3 tools
+- **Daily Picks** — fresh tool recommendations every day, filterable by role
+- **About** — editorial mission page
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- Production-ready AI discovery platform with 40+ real tools
+- No fake/placeholder data — all real tool data
+- Clean, opinionated tool recommendations (not a generic directory)
 
 ## Gotchas
 
-_Populate as you build — sharp edges, "always run X before Y" rules._
+- `index.css` CSS variables must use space-separated HSL values (no `hsl()` wrapper)
+- Google Font @import must be the VERY FIRST LINE of `index.css` (before `@import "tailwindcss"`)
+- Do not import React explicitly — Vite JSX transformer handles it
+- Use `useParams` from wouter (not react-router) for route params
+- `framer-motion` already in package.json — no need to install
 
 ## Pointers
 
-- See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details
+- See `.local/skills/react-vite/SKILL.md` for frontend build guidelines
+- See `.local/skills/pnpm-workspace` for monorepo structure
